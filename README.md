@@ -1,7 +1,7 @@
 # PH-TAIK Firmware Prototype
 **PharmaHub Thermo-Adaptive Insulin Kinetics**: a temperature-aware insulin pump control core.
 
-> ## ⚠️ Research prototype: not for human use
+> ##  Research prototype: not for human use
 > This code has **not** been validated as medical device software. It must **never** be flashed onto, or connected to, an insulin pump worn by a person. Insulin dosing errors can cause severe hypoglycaemia, diabetic ketoacidosis or death.
 > A real device needs development under IEC 62304, ISO 14971 and IEC 60601-2-24, clinical studies, and approval from NAFDAC and other regulators.
 
